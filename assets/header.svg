@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 100" fill="none">
+  <defs>
+    <linearGradient id="grad" x1="0" y1="0" x2="800" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4fc3f7"/>
+      <stop offset="33%" stop-color="#4caf50"/>
+      <stop offset="66%" stop-color="#9461b5"/>
+      <stop offset="100%" stop-color="#ff9800"/>
+    </linearGradient>
+  </defs>
+  <text x="400" y="65" text-anchor="middle"
+        font-family="'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace"
+        font-size="58" font-weight="800" letter-spacing="6"
+        fill="url(#grad)">LET THEM DISCUSS</text>
+</svg>
